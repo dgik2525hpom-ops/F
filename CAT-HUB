@@ -1,0 +1,18 @@
+local GAME_ID = 10775400864
+local SCRIPT_URL = "https://raw.githubusercontent.com/dgik2525hpom-ops/Y-hub/refs/heads/main/kraken_hub_windui.luaobfGkhub.lua"
+
+if game.GameId ~= GAME_ID then
+    warn("Game not supported")
+    return
+end
+
+local success, err = pcall(function()
+    local source = game:HttpGet(SCRIPT_URL)
+    local scriptFunction = loadstring(source)
+    assert(scriptFunction, "Invalid script")
+    scriptFunction()
+end)
+
+if not success then
+    warn(err)
+end

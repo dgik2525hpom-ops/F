@@ -1,5 +1,5 @@
 local GAME_ID = 10775400864
-local SCRIPT_URL = "https://raw.githubusercontent.com/dgik2525hpom-ops/Y-hub/refs/heads/main/kraken_hub_windui.luaobfGkhub.lua"
+local SCRIPT_URL = "https://raw.githubusercontent.com/dgik2525hpom-ops/V/refs/heads/main/cat_hub_khontaiobfGkhub.lua"
 
 if game.GameId ~= GAME_ID then
     warn("Game not supported")

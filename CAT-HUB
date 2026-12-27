@@ -1,7 +1,12 @@
-local GAME_ID = 10775400864
-local SCRIPT_URL = "https://raw.githubusercontent.com/dgik2525hpom-ops/V/refs/heads/main/cat_hub_khontaiobfGkhub.lua"
+local GAME_SCRIPTS = {
+    [10775400864] = "https://raw.githubusercontent.com/dgik2525hpom-ops/V/refs/heads/main/cat_hub_khontaiobfGkhub.lua",
 
-if game.GameId ~= GAME_ID then
+    [16732694052] = "https://raw.githubusercontent.com/dgik2525hpom-ops/V/refs/heads/main/cat_hub_fisch_2obfGkhub.lua"
+}
+
+local SCRIPT_URL = GAME_SCRIPTS[game.GameId]
+
+if not SCRIPT_URL then
     warn("Game not supported")
     return
 end

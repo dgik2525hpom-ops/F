@@ -3,7 +3,9 @@ local GAME_SCRIPTS = {
 
     [16732694052] = "https://raw.githubusercontent.com/dgik2525hpom-ops/V/refs/heads/main/cat_hub_fisch_2obfGkhub.lua",
 
-    [16116270224] = "https://raw.githubusercontent.com/dgik2525hpom-ops/V/refs/heads/main/cat_hub_dandysobfGkhub_v2.lua"
+    [16116270224] = "https://raw.githubusercontent.com/dgik2525hpom-ops/V/refs/heads/main/cat_hub_dandysobfGkhub_v2.lua",
+
+    [142823291] = "https://raw.githubusercontent.com/dgik2525hpom-ops/V/refs/heads/main/cat_hub_mm2_th.lua"
 }
 
 local SCRIPT_URL = GAME_SCRIPTS[game.GameId]

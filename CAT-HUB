@@ -30,5 +30,5 @@ local success, err = pcall(function()
 end)
 
 if not success then
-    warn("[KRAKEN HUB ERROR]", err)
+    warn("[cat hub error]", err)
 end

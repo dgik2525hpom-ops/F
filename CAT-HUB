@@ -8,20 +8,27 @@ local GAME_SCRIPTS = {
     [142823291] = "https://raw.githubusercontent.com/dgik2525hpom-ops/V/refs/heads/main/cat_hub_mm2_th.lua"
 }
 
-local SCRIPT_URL = GAME_SCRIPTS[game.GameId]
+local SCRIPT_URL = GAME_SCRIPTS[game.PlaceId] or GAME_SCRIPTS[game.GameId]
 
 if not SCRIPT_URL then
     warn("Game not supported")
+    warn("GameId:", game.GameId)
+    warn("PlaceId:", game.PlaceId)
     return
 end
 
 local success, err = pcall(function()
+    assert(type(loadstring) == "function", "loadstring is unavailable")
+
     local source = game:HttpGet(SCRIPT_URL)
-    local scriptFunction = loadstring(source)
-    assert(scriptFunction, "Invalid script")
+    assert(type(source) == "string" and #source > 0, "Failed to download script")
+
+    local scriptFunction, compileError = loadstring(source)
+    assert(scriptFunction, compileError or "Compile failed")
+
     scriptFunction()
 end)
 
 if not success then
-    warn(err)
+    warn("[KRAKEN HUB ERROR]", err)
 end

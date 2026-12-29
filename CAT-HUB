@@ -7,7 +7,7 @@ local GAME_SCRIPTS = {
 
     [142823291] = "https://raw.githubusercontent.com/dgik2525hpom-ops/V/refs/heads/main/cat_hub_mm2_th.lua",
 
-    [2753915549] = "https://github.com/dgik2525hpom-ops/V/blob/main/cat_hubobfGkhub_v2.lua"
+    [2753915549] = "https://raw.githubusercontent.com/dgik2525hpom-ops/V/refs/heads/main/cat_hubobfGkhub_v2.lua"
 }
 
 local SCRIPT_URL = GAME_SCRIPTS[game.PlaceId] or GAME_SCRIPTS[game.GameId]

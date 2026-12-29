@@ -5,7 +5,9 @@ local GAME_SCRIPTS = {
 
     [16116270224] = "https://raw.githubusercontent.com/dgik2525hpom-ops/V/refs/heads/main/cat_hub_dandysobfGkhub_v2.lua",
 
-    [142823291] = "https://raw.githubusercontent.com/dgik2525hpom-ops/V/refs/heads/main/cat_hub_mm2_th.lua"
+    [142823291] = "https://raw.githubusercontent.com/dgik2525hpom-ops/V/refs/heads/main/cat_hub_mm2_th.lua",
+
+    [2753915549] = "https://raw.githubusercontent.com/dgik2525hpom-ops/V/refs/heads/main/CAT-HUB-bf-autofarm-obf.lua"
 }
 
 local SCRIPT_URL = GAME_SCRIPTS[game.PlaceId] or GAME_SCRIPTS[game.GameId]
@@ -18,17 +20,13 @@ if not SCRIPT_URL then
 end
 
 local success, err = pcall(function()
-    assert(type(loadstring) == "function", "loadstring is unavailable")
-
     local source = game:HttpGet(SCRIPT_URL)
-    assert(type(source) == "string" and #source > 0, "Failed to download script")
-
     local scriptFunction, compileError = loadstring(source)
-    assert(scriptFunction, compileError or "Compile failed")
 
+    assert(scriptFunction, compileError or "Compile failed")
     scriptFunction()
 end)
 
 if not success then
-    warn("[cat hub error]", err)
+    warn("[CAT HUB ERROR]", err)
 end
